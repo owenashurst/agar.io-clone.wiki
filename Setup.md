@@ -12,20 +12,16 @@ Installation:
    ```
    cd agar.io-clone
    ```
- - Install gulp globally (may require root privileges):
-   ```
-   npm install -g gulp
-   ```
  - Install the application dependencies:
    ```
    npm install
    ```
  - Run the server:
    ```
-   gulp run
+   npm run start
    ```
 
-Your server should be listening to port 3000 by default.  You can change any of the default parameters by editing the `config.json` file.
+Your server should be listening to port 3000 by default.  You can change any of the default parameters by editing the `config` file.
 
 ### Bluemix Installation
 This assumes you've already signed up for a [IBM Bluemix](http://ibm.biz/bluemixsg) and [IBM Bluemix DevOps Services](https://hub.jazz.net) account.
